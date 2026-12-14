@@ -1,0 +1,24 @@
+Computer Science
+2
+Data Structures
+101
+30
+0
+Algorithms
+102
+25
+1
+101
+2
+Ali
+1
+Sara
+2
+2
+101
+102
+2
+101
+102
+40
+35
